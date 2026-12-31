@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,out=1,out=1,PASS,results/simulation.log VAL-T01
+T02,Missing or empty input,rejected=1 simulated=0 and out=x,rejected=1 simulated=0 and out=x,PASS,results/simulation.log REJECT SYN-MISSING and VAL-T02
+T03,Constraint violation,out=0,out=0,PASS,results/simulation.log VAL-T03

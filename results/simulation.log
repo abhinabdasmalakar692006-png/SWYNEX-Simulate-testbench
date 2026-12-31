@@ -1,0 +1,28 @@
+VCD info: dumpfile results/waveform.vcd opened for output.
+--- Practice data (synthetic) ---
+PASS   T01 reset=0 enable=0 a=0 b=0 expected=0 observed=0
+PASS   T02 reset=0 enable=0 a=0 b=1 expected=0 observed=0
+PASS   T03 reset=0 enable=0 a=1 b=0 expected=0 observed=0
+PASS   T04 reset=0 enable=0 a=1 b=1 expected=0 observed=0
+PASS   T05 reset=0 enable=1 a=0 b=0 expected=0 observed=0
+PASS   T06 reset=0 enable=1 a=0 b=1 expected=0 observed=0
+PASS   T07 reset=0 enable=1 a=1 b=0 expected=0 observed=0
+PASS   T08 reset=0 enable=1 a=1 b=1 expected=1 observed=1
+PASS   T09 reset=1 enable=0 a=0 b=0 expected=0 observed=0
+PASS   T10 reset=1 enable=0 a=0 b=1 expected=0 observed=0
+PASS   T11 reset=1 enable=0 a=1 b=0 expected=0 observed=0
+PASS   T12 reset=1 enable=0 a=1 b=1 expected=0 observed=0
+PASS   T13 reset=1 enable=1 a=0 b=0 expected=0 observed=0
+PASS   T14 reset=1 enable=1 a=0 b=1 expected=0 observed=0
+PASS   T15 reset=1 enable=1 a=1 b=0 expected=0 observed=0
+PASS   T16 reset=1 enable=1 a=1 b=1 expected=0 observed=0
+--- Validation cases ---
+PASS   VAL-T01 Normal input : expected out=1, observed out=1
+REJECT SYN-MISSING : missing or non-binary field (not replaced, not simulated)
+PASS   VAL-T02 Missing or empty input : expected rejected=1 simulated=0 and out=x, observed rejected=1 simulated=0 and out=x
+PASS   VAL-T03 Constraint violation : expected out=0, observed out=0
+--- Summary ---
+Practice records: 16  passed: 16  failed: 0  rejected: 0
+Validation cases: 3  failed: 0
+RESULT: PASS
+tb/tb_controller.v:149: $finish called at 190000 (1ps)
